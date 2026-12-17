@@ -4,6 +4,13 @@ An original AI skill that creates **Indian mythology shorts** (Ramayana, Mahabha
 
 Works with **Claude** (as a skill) and **Gemini** (as a Gem / master prompt).
 
+## 📸 Gallery — frames from actual videos
+
+| Hanuman | Mura | Ganga |
+|---|---|---|
+| ![Hanuman cover](screenshots/hanuman-v5-cover.jpg) | ![Mura cover](screenshots/mura-cover.jpg) | ![Ganga frame](screenshots/ganga-1.jpg) |
+| ![Hanuman frame 1](screenshots/hanuman-1.jpg) | ![Hanuman frame 2](screenshots/hanuman-2.jpg) | ![Mura frame](screenshots/mura-1.jpg) |
+
 ## ✨ What it makes
 - 40–60s vertical mythology shorts with living puppets (idle, walk, fly, talk, pray, blinking)
 - New frame/background roughly every second — never one static background
