@@ -1,4 +1,4 @@
-# 🎭 MAYA EFFECTS Claude Skill — Faceless Mythology Shorts Skill
+# 🎭 MAYA EFFECTS Claude Skill
 
 An original AI skill that creates **Indian mythology shorts** (Ramayana, Mahabharata, Puranas) in a **Tholu Bommalata shadow-puppet** style — narrated vertical videos (9:16) made entirely with code + AI. Inspired by the shadow-puppet genre; all artwork, scripts and code are original.
 
