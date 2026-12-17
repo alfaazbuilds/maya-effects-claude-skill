@@ -4,12 +4,21 @@ An original AI skill that creates **Indian mythology shorts** (Ramayana, Mahabha
 
 Works with **Claude** (as a skill) and **Gemini** (as a Gem / master prompt).
 
+## ▶ Watch the demo
+
+**[▶ Brahma–Ketaki demo video (47s)](demo/brahma-ketaki-demo.mp4)** — *"The creator of the universe has almost no temples. All because one white flower told a lie."*
+
+## 📄 Get the skill file
+
+**[📄 MYTHIC-PUPPET-SKILL.md](MYTHIC-PUPPET-SKILL.md)** — download and use it with Claude / Gemini.
+
 ## 📸 Gallery — frames from actual videos
 
 | Hanuman | Mura | Ganga |
 |---|---|---|
 | ![Hanuman cover](screenshots/hanuman-v5-cover.jpg) | ![Mura cover](screenshots/mura-cover.jpg) | ![Ganga frame](screenshots/ganga-1.jpg) |
 | ![Hanuman frame 1](screenshots/hanuman-1.jpg) | ![Hanuman frame 2](screenshots/hanuman-2.jpg) | ![Mura frame](screenshots/mura-1.jpg) |
+| ![Brahma-Ketaki 1](screenshots/brahma-ketaki-1.jpg) | ![Brahma-Ketaki 2](screenshots/brahma-ketaki-2.jpg) | |
 
 ## ✨ What it makes
 - 40–60s vertical mythology shorts with living puppets (idle, walk, fly, talk, pray, blinking)
@@ -19,6 +28,7 @@ Works with **Claude** (as a skill) and **Gemini** (as a Gem / master prompt).
 - Local Kokoro AI voice + Whisper captions — $0, no API key
 
 ## 🎬 Example videos made with it
+- 🆕 *Brahma & the Ketaki Flower* (47s) — [watch the demo](demo/brahma-ketaki-demo.mp4)
 - *When Hanuman Tried to Eat the Sun* (41s)
 - *His Touch Could Kill Gods. Vishnu Asked Him to Touch One Thing.* — Mura, Vamana Purana (52s)
 - *How the Ganga Came to Earth* (41s)
