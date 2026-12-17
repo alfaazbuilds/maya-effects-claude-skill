@@ -7,18 +7,12 @@ Works with **Claude** (as a skill) and **Gemini** (as a Gem / master prompt).
 ## ▶ Watch the demo
 
 **[▶ Brahma–Ketaki demo video (47s)](demo/brahma-ketaki-demo.mp4)** — *"The creator of the universe has almost no temples. All because one white flower told a lie."*
+**Demo:** https://youtube.com/shorts/6Uuurhana0k
 
 ## 📄 Get the skill file
 
-**[📄 MYTHIC-PUPPET-SKILL.md](MYTHIC-PUPPET-SKILL.md)** — download and use it with Claude / Gemini.
+**[📄 MYTHIC-PUPPET-SKILL-FINAL.md](MYTHIC-PUPPET-SKILL-FINAL.md)** — download and use it with Claude / Gemini.
 
-## 📸 Gallery — frames from actual videos
-
-| Hanuman | Mura | Ganga |
-|---|---|---|
-| ![Hanuman cover](screenshots/hanuman-v5-cover.jpg) | ![Mura cover](screenshots/mura-cover.jpg) | ![Ganga frame](screenshots/ganga-1.jpg) |
-| ![Hanuman frame 1](screenshots/hanuman-1.jpg) | ![Hanuman frame 2](screenshots/hanuman-2.jpg) | ![Mura frame](screenshots/mura-1.jpg) |
-| ![Brahma-Ketaki 1](screenshots/brahma-ketaki-1.jpg) | ![Brahma-Ketaki 2](screenshots/brahma-ketaki-2.jpg) | |
 
 ## ✨ What it makes
 - 40–60s vertical mythology shorts with living puppets (idle, walk, fly, talk, pray, blinking)
@@ -52,5 +46,16 @@ Paste the master prompt into a Gemini Gem so the workflow persists. Note: a Gem 
 Mythic Puppet is style #7 in my faceless-shorts skill. Other styles: Deep Dive 3D, Night File 3D, Inside Out, Stick Story, Paper Atlas, Tall Tale 3D.
 
 ## 🔗 Find me
-- Website: https://alfaaz-links.netlify.app
-- Instagram: @veg.gungunn · Pinterest: @dellusional7 · X: @singerskigc
+- Website: https://alfaaz-builds-playbook.pages.dev/
+- Instagram: @veg.gungunn · Pinterest: @dellusional7
+## Gallery - Mythic v6 kit sheets
+
+| Kit 2 | Kit 3 |
+|---|---|
+| ![Mythic v6 kit 2 sheet](screenshots/mythic-v6-kit2-sheet.jpg) | ![Mythic v6 kit 3 sheet](screenshots/mythic-v6-kit3-sheet.jpg) |
+| ![Mythic v6 kit 4 sheet](screenshots/mythic-v6-kit4-sheet.jpg) | ![Mythic v6 kit 5 sheet](screenshots/mythic-v6-kit5-sheet.jpg) |
+
+**Final skill file:** [MYTHIC-PUPPET-SKILL-FINAL.md](MYTHIC-PUPPET-SKILL-FINAL.md)
+**Playbook:** https://alfaaz-builds-playbook.pages.dev/
+
+
