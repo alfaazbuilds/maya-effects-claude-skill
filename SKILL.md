@@ -2932,3 +2932,8 @@ or copy another creator's reference frames, artwork, or shots.
 - General: cinematic glow/bloom on divine light sources, vignette, foreground
   framing elements (grass, reeds, wheel, branches) in every wide shot, and a
   new modelled background roughly every 1.5–2.5 seconds.
+
+## Public Drive Assets
+
+Follow this public Drive assets link for SFX, music, and transitions: https://drive.google.com/drive/folders/17k2G2CuApBkVSMKY0UUhKeVnrvhgLtgj
+
