@@ -59,3 +59,8 @@ Mythic Puppet is style #7 in my faceless-shorts skill. Other styles: Deep Dive 3
 **Playbook:** https://alfaaz-builds-playbook.pages.dev/
 
 
+
+## Public Drive Assets
+
+Follow this public Drive assets link for SFX, music, and transitions: https://drive.google.com/drive/folders/17k2G2CuApBkVSMKY0UUhKeVnrvhgLtgj
+
